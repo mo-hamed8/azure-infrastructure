@@ -1,10 +1,9 @@
-resource "azurerm_resource_group" "main" {
-  name     = var.resource_group_name
-  location = var.location
+resource "azurerm_resource_group" "test" {
+  name     = "rg-terraform-test"
+  location = "UAE North"
 
   tags = {
-    Project     = var.project_name
-    Environment = var.environment
-    ManagedBy   = "Terraform"
+    environment = "test"
+    managed_by  = "terraform"
   }
 }
